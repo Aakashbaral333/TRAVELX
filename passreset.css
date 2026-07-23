@@ -1,0 +1,78 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(rgba(11,29,42,.8), rgba(11,29,42,.8)),
+    url("images/login-bg.jpg") center/cover no-repeat;
+}
+
+.forgot-card{
+    width:420px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(15px);
+    padding:40px;
+    border-radius:20px;
+    color:#fff;
+    text-align:center;
+}
+
+.forgot-card h2{
+    margin-bottom:15px;
+}
+
+.forgot-card p{
+    margin-bottom:25px;
+    line-height:1.6;
+    color:#ddd;
+}
+
+.input-box{
+    display:flex;
+    align-items:center;
+    background:#fff;
+    border-radius:30px;
+    padding:12px 20px;
+    margin-bottom:20px;
+}
+
+.input-box i{
+    color:#0b1d2a;
+    margin-right:10px;
+}
+
+.input-box input{
+    border:none;
+    outline:none;
+    width:100%;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:30px;
+    background:#00d4ff;
+    color:#fff;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#009fc0;
+}
+
+.back{
+    display:inline-block;
+    margin-top:20px;
+    color:#00d4ff;
+    text-decoration:none;
+}
